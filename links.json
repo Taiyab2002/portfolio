@@ -1,0 +1,26 @@
+{
+  "github": {
+    "label": "GitHub profile",
+    "url": "https://github.com/Taiyab2002"
+  },
+  "linkedin": {
+    "label": "LinkedIn profile",
+    "url": "https://www.linkedin.com/in/md-taiyab-ur-rahman/"
+  },
+  "email": {
+    "label": "Email",
+    "url": "mailto:taiyaburrahman2742@gmail.com"
+  },
+  "researchmate": {
+    "label": "ResearchMate repository",
+    "url": "https://github.com/Taiyab2002/ResearchMate"
+  },
+  "kaggle-ml": {
+    "label": "Kaggle Intro to Machine Learning",
+    "url": "https://www.kaggle.com/learn/intro-to-machine-learning"
+  },
+  "ostad": {
+    "label": "Ostad",
+    "url": "https://ostad.app/"
+  }
+}

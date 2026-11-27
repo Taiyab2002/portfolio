@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Abstract emerald orbital illustration">
+<defs>
+ <radialGradient id="bg" cx="48%" cy="38%" r="72%"><stop stop-color="#1d4930"/><stop offset=".62" stop-color="#0b2417"/><stop offset="1" stop-color="#06140d"/></radialGradient>
+ <radialGradient id="core"><stop stop-color="#d4f59a" stop-opacity=".9"/><stop offset=".35" stop-color="#7da85c" stop-opacity=".45"/><stop offset="1" stop-color="#244b30" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <rect width="600" height="600" fill="url(#bg)"/>
+ <circle cx="300" cy="300" r="180" fill="url(#core)"/>
+ <g fill="none" stroke="#c9ed83" stroke-opacity=".48">
+  <animateTransform attributeName="transform" type="rotate" from="0 300 300" to="360 300 300" dur="42s" repeatCount="indefinite"/>
+  <circle cx="300" cy="300" r="215" stroke-width="1.5"/>
+  <ellipse cx="300" cy="300" rx="248" ry="104" stroke-width="1.2" transform="rotate(-34 300 300)"/>
+  <ellipse cx="300" cy="300" rx="248" ry="104" stroke-width="1.2" transform="rotate(48 300 300)"/>
+  <circle cx="300" cy="300" r="145" stroke-opacity=".22" stroke-dasharray="3 12"/>
+ </g>
+ <g fill="#d7f69b" filter="url(#glow)">
+  <circle cx="300" cy="85" r="7"/><circle cx="510" cy="300" r="5"/><circle cx="150" cy="435" r="6"/>
+ </g>
+ <g transform="translate(300 300)">
+  <path d="M-64 48V-48h24l40 57 40-57h24v96H38V-8L0 43-38-8v56z" fill="#d8f39a" opacity=".88"/>
+  <circle r="112" fill="none" stroke="#d8f39a" stroke-opacity=".18" stroke-width="1"/>
+ </g>
+ <g fill="#d8f39a" font-family="Arial,sans-serif" font-size="13" letter-spacing="4" opacity=".72">
+  <text x="300" y="548" text-anchor="middle">LEARN • BUILD • EXPLORE</text>
+ </g>
+ <g transform="rotate(0 300 300)">
+  <circle cx="300" cy="85" r="10" fill="none" stroke="#d8f39a" stroke-opacity=".6"/>
+ </g>
+</svg>
