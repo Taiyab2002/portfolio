@@ -1,35 +1,164 @@
-# MD. Taiyab Ur Rahman — Premium Emerald Portfolio
+# MD. Taiyab Ur Rahman | Personal Portfolio
 
-**Master Version · Emerald Visual Identity + Career Alignment**
+<p align="center">
+  <a href="https://taiyab-portfolio.onrender.com">
+    <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-9BCB50?style=for-the-badge&logo=render&logoColor=white" alt="Live Portfolio">
+  </a>
+  <img src="https://img.shields.io/badge/Status-Live-success?style=for-the-badge" alt="Project Status">
+  <img src="https://img.shields.io/badge/Runtime-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+</p>
 
-This build combines the v7 multi-page project with the separately updated `style.css` and the italic `Taiyab` wordmark in every page header and footer. Phase 1 refines the emerald palette, atmospheric lighting, portrait depth, glass-like surfaces, card elevation, focus states, and reduced-motion behavior. The visual system and navigation are retained while the portfolio content is aligned with the owner’s stated direction: Machine Learning Engineering and Generative AI / LLM Engineering. Learning tools and future topics are clearly distinguished from professional proficiency. ResearchMate remains In Progress and SmartScholar remains Planned.
+<p align="center">
+  A personal portfolio showcasing my academic background, interests, learning journey, and projects as a Computer Science and Engineering student exploring Machine Learning and Generative AI.
+</p>
 
-This is a multi-page portfolio with a shared emerald visual system, responsive navigation, scroll-reveal animations, 3D hover effects, and a small Node.js redirect/click-tracking server.
+<p align="center">
+  <strong><a href="https://taiyab-portfolio.onrender.com">Explore the Live Portfolio →</a></strong>
+</p>
 
-## Pages
-- `index.html` — Home / hero and page directory
-- `about.html` — About
-- `interests.html` — ML, Deep Learning, Generative AI interests and learning toolkit
-- `work.html` — Projects
-- `learning-path.html` — Learning roadmap
-- `credentials.html` — Education and courses
-- `contact.html` — Contact
+---
 
-## Run locally
-Requires Node.js 18 or newer.
+## About
 
-```bash
-npm start
+Welcome to my personal portfolio repository.
+
+I am a final-year Computer Science and Engineering student at Metropolitan University, Bangladesh, with a growing interest in **Machine Learning Engineering** and **Generative AI / LLM Engineering**.
+
+This portfolio represents my learning journey, technical interests, academic background, and ongoing work. My current focus is on strengthening my foundations in programming, mathematics, algorithms, and machine learning before applying them to practical AI systems.
+
+My long-term goal is to grow into an AI Engineer capable of building meaningful, intelligent, and real-world solutions.
+
+## Portfolio Highlights
+
+- Multi-page personal portfolio with a consistent visual identity.
+- Dark emerald design with modern typography and visual details.
+- Responsive navigation and page layouts.
+- Scroll-reveal animations and interactive hover effects.
+- Dedicated pages for personal background, interests, projects, and learning goals.
+- Node.js-powered link redirects and click tracking.
+- Centralized external link configuration through `links.json`.
+
+## Website Pages
+
+| Page | Description |
+|---|---|
+| Home | Introduction and portfolio overview |
+| About | Personal background and career direction |
+| Interests | Machine Learning, Deep Learning, and Generative AI interests |
+| Projects | Selected projects and development progress |
+| Learning Path | Learning goals and roadmap |
+| Education | Academic background and credentials |
+| Contact | Contact information and professional links |
+
+## Tech Stack
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+
+**Backend**
+- Node.js
+- Native Node.js HTTP module
+
+**Deployment**
+- Render
+- GitHub
+
+## Run Locally
+
+To run this project on your local machine:
+
+### Prerequisites
+
+- Node.js 18 or newer
+- Git
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Taiyab2002/portfolio.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd portfolio
+   ```
+
+3. Start the server:
+
+   ```bash
+   npm start
+   ```
+
+4. Open your browser and visit:
+
+   ```text
+   http://localhost:3000
+   ```
+
+The project uses Node.js to serve the website and handle redirect routes. Running the Node.js server is recommended instead of using VS Code Live Server.
+
+## Project Structure
+
+```text
+portfolio/
+├── assets/
+│   ├── profile.jpg
+│   └── profile-placeholder.svg
+├── index.html
+├── about.html
+├── interests.html
+├── work.html
+├── learning-path.html
+├── credentials.html
+├── contact.html
+├── style.css
+├── script.js
+├── server.js
+├── links.json
+├── package.json
+├── render.yaml
+├── .gitignore
+└── README.md
 ```
 
-Then open http://localhost:3000. Use the Node server, not VS Code Live Server, so `/go/...` redirect links and anonymous click tracking work.
+## Deployment
 
-## Profile photo
-There is no public upload/change-photo control. Replace `assets/profile-placeholder.svg` with your own image file and update the `src` on the profile `<img>` in `index.html` to `assets/profile.jpg` (or your chosen filename). Keep the file in `assets/` and redeploy.
+This portfolio is deployed on **Render** as a Node.js Web Service.
 
-## Links and tracking
-Edit `links.json` to maintain external destinations. Internal links such as `/go/researchmate` redirect through `server.js` and log only a timestamp and configured link key (no IP address or user-agent). The ResearchMate destination is:
-https://github.com/Taiyab2002/ResearchMate
+The repository includes a `render.yaml` Blueprint configuration to define the deployment settings.
 
-## Deploy
-The project includes `render.yaml` and runs as a Node web service. On Render, use the included configuration or set the start command to `npm start`. For persistent click logs, configure a persistent disk and set `CLICK_LOG_PATH` to a path on that disk; otherwise logs may not survive service restarts.
+- **Build Command:** `npm install`
+- **Start Command:** `npm start`
+- **Runtime:** Node.js
+
+The deployed service serves both the frontend pages and backend functionality through a single application.
+
+**Live Website:**  
+https://taiyab-portfolio.onrender.com
+
+### Note on Free Hosting
+
+The Render Free instance may spin down after a period of inactivity. The first request after inactivity can take additional time to respond.
+
+Click-tracking logs are stored locally by the application and may not persist across service restarts on the free instance.
+
+## Connect With Me
+
+- **GitHub:** https://github.com/Taiyab2002
+- **LinkedIn:** https://www.linkedin.com/in/md-taiyab-ur-rahman
+- **Email:** taiyaburrahman2742@gmail.com
+
+---
+
+<p align="center">
+  <em>"Curiosity is my learning path..."</em>
+</p>
+
+<p align="center">
+  © MD. Taiyab Ur Rahman
+</p>
